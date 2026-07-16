@@ -1,0 +1,46 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": { "navigationBarTitleText": "登录", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/tickets/tickets",
+      "style": { "navigationBarTitleText": "上门工单" }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": { "navigationBarTitleText": "上门详情" }
+    },
+    {
+      "path": "pages/report/report",
+      "style": { "navigationBarTitleText": "上门作业回填" }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": { "navigationBarTitleText": "我的" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "不良资产处置",
+    "navigationBarBackgroundColor": "#4f46e5",
+    "backgroundColor": "#f2f3f7"
+  },
+  "tabBar": {
+    "color": "#8a8a8a",
+    "selectedColor": "#4f46e5",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/tickets/tickets",
+        "text": "工单"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  }
+}
